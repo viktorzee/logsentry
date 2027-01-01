@@ -17,15 +17,15 @@ Count failed logins per IP and per user, and flag anything that crosses a thresh
 - **Brute-force rule:** flag an IP with 5 or more failures within 2 minutes.
 - **Password-spraying rule (stretch):** flag an IP that fails against 4 or more different usernames.
 - The threshold and window are set in one place, at the top of `logsentry.py`.
-- `test_logsentry.py`: 15 pytest tests using small hand-made logs.
+- `test_logsentry.py`: 13 pytest tests using small hand-made logs.
 
 ## Configuration
 
 ```python
-FAILED_THRESHOLD = 5                # this many failures...
+FAILED_THRESHOLD = 5                # this many failed logins...
 TIME_WINDOW = timedelta(minutes=2)  # ...within this much time = brute force
-SPRAY_USER_THRESHOLD = 4            # one IP failing against this many different users = spraying
-TOP_N = 5                           # how many IPs/users to show in the top lists
+SPRAY_USER_THRESHOLD = 4            # one IP failing on this many different users = password spraying
+TOP_N = 5                           # how many IPs and users to show in the top lists
 ```
 
 ## How the brute-force rule works
@@ -51,23 +51,23 @@ Failed logins:     34
 Malformed lines:   5
 
 Top 5 IPs by failed logins:
-  192.168.1.150   6
-  192.168.1.77    5
-  192.168.1.99    5
-  192.168.1.11    3
-  192.168.1.20    2
+   192.168.1.150 - 6
+   192.168.1.77 - 5
+   192.168.1.99 - 5
+   192.168.1.11 - 3
+   192.168.1.20 - 2
 
 Top 5 users by failed logins:
-  admin           8
-  grace           6
-  frank           5
-  charlie         4
-  eve             4
+   admin - 8
+   grace - 6
+   frank - 5
+   charlie - 4
+   eve - 4
 
-Brute force (5+ failures within 0:02:00):
+Brute force: 5 or more failures within 0:02:00
   FLAGGED: 192.168.1.99
 
-Password spraying (1 IP failing against 4+ users):
+Password spraying: one IP failing on 4 or more users
   FLAGGED: 192.168.1.150
 ```
 
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 pytest -v
 ```
 
-The tests build tiny logs by hand and check both sides of each rule: bursts that should be flagged, and near-misses that shouldn't (failures spread over an hour, only 4 failures, failures spread across different IPs, successes mixed in).
+The tests build tiny logs by hand and check both sides of each rule: bursts that should be flagged, and near-misses that shouldn't (failures spread over an hour, only 4 failures, failures from different IPs).
 
 ## Done-when checklist
 
