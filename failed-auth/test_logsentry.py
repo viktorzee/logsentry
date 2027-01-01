@@ -1,3 +1,4 @@
+import os
 from datetime import timedelta
 
 from logsentry import count_failures, find_brute_force, find_spraying, parse_lines
@@ -112,7 +113,8 @@ def test_many_failures_against_one_user_is_not_spraying():
 # ---------- the real sample log ----------
 
 def test_sample_log_flags_the_right_ips():
-    with open("sample_auth.log") as file:
+    log_path = os.path.join(os.path.dirname(__file__), "sample_auth.log")   # next to this test file
+    with open(log_path) as file:
         records, malformed = parse_lines(file)
     assert find_brute_force(records) == ["192.168.1.99"]      # the fast admin burst
     assert "192.168.1.77" not in find_brute_force(records)    # 5 failures over an hour
