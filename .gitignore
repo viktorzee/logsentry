@@ -1,3 +1,6 @@
 __pycache__/
 .pytest_cache/
 .venv/
+
+# Real log lines from your own machine: never commit these
+real-log-format-and-alert-response/auth.log

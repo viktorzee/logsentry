@@ -1,0 +1,75 @@
+Dec  1 08:09:03 demo-vm sshd[4005]: Accepted publickey for bob from 192.168.1.11 port 59033 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforbob
+Dec  1 08:09:04 demo-vm systemd-logind[612]: New session 3 of user bob.
+Dec  1 08:09:33 demo-vm CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 08:24:23 demo-vm sshd[4020]: Accepted password for alice from 192.168.1.10 port 58048 ssh2
+Dec  1 08:24:24 demo-vm systemd-logind[612]: New session 4 of user alice.
+Dec  1 08:32:39 demo-vm sshd[4030]: Accepted publickey for dana from 192.168.1.13 port 53013 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTfordana
+Dec  1 08:32:40 demo-vm systemd-logind[612]: New session 5 of user dana.
+Dec  1 08:33:24 demo-vm sudo:    dana : TTY=pts/0 ; PWD=/home/dana ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 08:41:36 demo-vm sshd[4035]: Accepted publickey for bob from 192.168.1.11 port 40496 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforbob
+Dec  1 08:41:37 demo-vm systemd-logind[612]: New session 6 of user bob.
+Dec  1 09:12:
+Dec  1 08:49:19 demo-vm sshd[4066]: Accepted password for alice from 192.168.1.10 port 48828 ssh2
+Dec  1 08:49:20 demo-vm systemd-logind[612]: New session 7 of user alice.
+Dec  1 08:49:49 demo-vm CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 09:04:28 demo-vm sshd[4103]: Accepted publickey for dana from 192.168.1.13 port 52942 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTfordana
+Dec  1 09:04:29 demo-vm systemd-logind[612]: New session 8 of user dana.
+Dec  1 09:05:00 demo-vm sshd[4609]: Failed password for grace from 192.168.1.77 port 48461 ssh2
+Dec  1 09:17:03 demo-vm sshd[4135]: Accepted password for bob from 192.168.1.11 port 44455 ssh2
+Dec  1 09:17:04 demo-vm systemd-logind[612]: New session 9 of user bob.
+Dec  1 09:20:00 demo-vm sshd[4645]: Failed password for grace from 192.168.1.77 port 49928 ssh2
+Dec  1 09:25:45 demo-vm sshd[4162]: Accepted password for charlie from 192.168.1.12 port 49864 ssh2
+Dec  1 09:25:46 demo-vm systemd-logind[612]: New session 10 of user charlie.
+Dec  1 09:26:30 demo-vm sudo:    charlie : TTY=pts/0 ; PWD=/home/charlie ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 09:35:00 demo-vm sshd[4646]: Failed password for grace from 192.168.1.77 port 51105 ssh2
+Dec  1 09:39:24 demo-vm sshd[4200]: Accepted publickey for dana from 192.168.1.13 port 53355 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTfordana
+this line is not from auth.log at all
+Dec  1 09:39:25 demo-vm systemd-logind[612]: New session 11 of user dana.
+Dec  1 09:39:54 demo-vm CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 09:48:21 demo-vm sshd[4239]: Accepted publickey for charlie from 192.168.1.12 port 49164 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforcharlie
+Dec  1 09:48:22 demo-vm systemd-logind[612]: New session 12 of user charlie.
+Dec  1 09:50:00 demo-vm sshd[4684]: Failed password for grace from 192.168.1.77 port 53605 ssh2
+Dec  1 10:04:48 demo-vm sshd[4276]: Accepted password for bob from 192.168.1.11 port 57752 ssh2
+Dec  1 10:04:49 demo-vm systemd-logind[612]: New session 13 of user bob.
+Dec  1 10:05:00 demo-vm sshd[4686]: Failed password for grace from 192.168.1.77 port 50317 ssh2
+Dec  1 10:19:30 demo-vm sshd[4294]: Accepted password for alice from 192.168.1.10 port 58793 ssh2
+Dec  1 10:19:31 demo-vm systemd-logind[612]: New session 14 of user alice.
+Dec  1 10:29:21 demo-vm sshd[4300]: Failed password for alice from 192.168.1.10 port 55843 ssh2
+Dec  1 10:29:37 demo-vm sshd[4310]: Accepted publickey for alice from 192.168.1.10 port 53450 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforalice
+Dec  1 10:29:38 demo-vm systemd-logind[612]: New session 15 of user alice.
+Dec  1 10:30:00 demo-vm sshd[4408]: Failed password for root from 192.168.1.66 port 51802 ssh2
+
+Dec  1 10:30:04 demo-vm sshd[4433]: Failed password for root from 192.168.1.66 port 52379 ssh2
+Dec  1 10:30:07 demo-vm CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 10:30:08 demo-vm sshd[4467]: Failed password for root from 192.168.1.66 port 55086 ssh2
+Dec  1 10:30:12 demo-vm sshd[4506]: Failed password for root from 192.168.1.66 port 52654 ssh2
+Dec  1 10:30:16 demo-vm sshd[4513]: Failed password for root from 192.168.1.66 port 58325 ssh2
+Dec  1 10:30:20 demo-vm sshd[4531]: Failed password for root from 192.168.1.66 port 56614 ssh2
+Dec  1 10:30:22 demo-vm sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 10:30:24 demo-vm sshd[4547]: Failed password for root from 192.168.1.66 port 54129 ssh2
+Dec  1 10:30:28 demo-vm sshd[4575]: Failed password for root from 192.168.1.66 port 49866 ssh2
+Dec  1 10:30:33 demo-vm sshd[4575]: Connection closed by authenticating user root 192.168.1.66 port 51022 [preauth]
+Dec  1 10:34:57 demo-vm sshd[4313]: Accepted password for charlie from 192.168.1.12 port 43896 ssh2
+Dec  1 10:34:58 demo-vm systemd-logind[612]: New session 16 of user charlie.
+Dec  1 10:50:16 demo-vm sshd[4331]: Accepted publickey for alice from 192.168.1.10 port 58050 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforalice
+Dec  1 10:50:17 demo-vm systemd-logind[612]: New session 17 of user alice.
+Dec  1 11:03:53 demo-vm sshd[4338]: Accepted password for bob from 192.168.1.11 port 42522 ssh2
+Dec  1 11:03:54 demo-vm systemd-logind[612]: New session 18 of user bob.
+Dec  1 11:19:07 demo-vm sshd[4378]: Accepted publickey for alice from 192.168.1.10 port 49555 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforalice
+Dec  1 11:19:08 demo-vm systemd-logind[612]: New session 19 of user alice.
+Dec  1 11:19:37 demo-vm CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 11:28:36 demo-vm sshd[4399]: Accepted publickey for bob from 192.168.1.11 port 51135 ssh2: ED25519 SHA256:FAKEKEYFINGERPRINTforbob
+Dec  1 11:28:37 demo-vm systemd-logind[612]: New session 20 of user bob.
+Dec  1 11:29:21 demo-vm sudo:    bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 12:00:00 demo-vm sshd[4687]: Invalid user admin from 10.0.0.50 port 52337
+Dec  1 12:00:02 demo-vm sshd[4695]: Failed password for invalid user admin from 10.0.0.50 port 59307 ssh2
+Dec  1 12:00:40 demo-vm sshd[4696]: Invalid user test from 10.0.0.50 port 41968
+Dec  1 12:00:42 demo-vm sshd[4725]: Failed password for invalid user test from 10.0.0.50 port 50893 ssh2
+Dec  1 12:01:20 demo-vm sshd[4726]: Invalid user oracle from 10.0.0.50 port 51564
+Dec  1 12:01:22 demo-vm sshd[4764]: Failed password for invalid user oracle from 10.0.0.50 port 51553 ssh2
+Dec  1 12:02:00 demo-vm sshd[4765]: Invalid user ubuntu from 10.0.0.50 port 49139
+Dec  1 12:02:02 demo-vm sshd[4766]: Failed password for invalid user ubuntu from 10.0.0.50 port 56040 ssh2
+Dec  1 12:02:40 demo-vm sshd[4767]: Invalid user postgres from 10.0.0.50 port 59312
+Dec  1 12:02:42 demo-vm sshd[4768]: Failed password for invalid user postgres from 10.0.0.50 port 41984 ssh2
+Dec  1 12:03:20 demo-vm sshd[4769]: Invalid user guest from 10.0.0.50 port 52096
+Dec  1 12:03:22 demo-vm sshd[4798]: Failed password for invalid user guest from 10.0.0.50 port 48228 ssh2
